@@ -1,0 +1,9 @@
+## Task 1 – Gitea Local Setup
+
+- Reviewed the Gitea project structure and documentation
+- Configured the Windows development environment
+- Built the backend and frontend from source
+- Ran Gitea locally without Docker
+- Configured SQLite3
+- Resolved dependency and frontend initialization issues
+- Documented the complete setup process
